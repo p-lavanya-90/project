@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Large ML files
+*.pt
+*.pth
+*.h5
+
+# Dataset folders
+raw_dataset/
+dataset/
